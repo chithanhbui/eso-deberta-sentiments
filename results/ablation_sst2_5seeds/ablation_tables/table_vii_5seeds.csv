@@ -1,0 +1,12 @@
+configuration,seeds,F1,ECE,new_seeds
+Baseline,5,95.89 ± 0.26,3.23 ± 0.22,0
+Baseline + R7,5,95.80 ± 0.28,3.23 ± 0.22,0
+Evidence only,5,95.20 ± 0.42,3.25 ± 0.69,2
+"Concatenation, no consistency",5,95.73 ± 0.27,3.10 ± 0.36,2
+"Gate, no consistency",5,95.59 ± 0.39,3.35 ± 0.34,2
+ESO (gate + consistency),5,95.82 ± 0.29,1.85 ± 0.68,0
+ESO + R7,5,95.55 ± 0.73,1.85 ± 0.68,0
+ESO + evidence,5,95.62 ± 0.25,2.00 ± 0.33,0
+ESO + evidence + R7,5,95.11 ± 0.33,2.00 ± 0.33,0
+"ESO + evidence, no cross-fitting",5,94.63 ± 0.72,1.83 ± 0.44,2
+"ESO + evidence, no VADER",5,95.62 ± 0.21,1.27 ± 0.18,2

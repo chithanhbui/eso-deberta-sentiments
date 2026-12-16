@@ -1,0 +1,35 @@
+digraph G {
+  graph [rankdir=TB, fontname="Inter", nodesep=0.12, ranksep=0.14, pad=0.03, newrank=true, splines=spline];
+  node  [shape=box, style="rounded,filled", fontname="Inter", fontsize=9, color="#8fbfd6", fillcolor="#f2f9fc", penwidth=0.8, margin="0.06,0.035"];
+  edge  [color="#5a6b75", arrowsize=0.5, penwidth=0.8, fontname="Inter", fontsize=8, fontcolor="#33424a"];
+
+  train  [label=<Labelled training data<br/><font point-size="7.5">full split or 1&#8211;10 % subsample</font>>, fillcolor="#ffffff"];
+  induce [label=<Lexicon induction<br/><font point-size="7.5">Eq. 1&#8211;3, <i>q</i> &#8805; <i>q</i><sub>min</sub>, MWEs</font>>];
+  vader  [label=<VADER<br/><font point-size="7.5">label-independent</font>>, fillcolor="#ffffff"];
+  eso    [label=<<b>ESO (OWL 2)</b><br/><font point-size="7.5">entries &#183; valence shifters &#183; R1&#8211;R7<br/>train evidence cross-fitted (K = 5)</font>>, fillcolor="#dff1f9", color="#0098CD", penwidth=1.0];
+  x      [label=<Input text <i>x</i>&#7522;>, shape=box, style="filled", fillcolor="#ffffff", color="#5a6b75"];
+  reason [label=<Reasoner R1&#8211;R6<br/><font point-size="7.5">negation, intensity, contrast</font>>, fillcolor="#e8f7f2", color="#00b894"];
+  feats  [label=<<i>o</i>&#7522;, <i>r</i>&#7522;, &#960;&#7522;<br/><font point-size="7.5">16-d features, reliability, prior</font>>, fillcolor="#e8f7f2", color="#00b894"];
+  hint   [label=<Evidence text <i>e</i>&#7522;<br/><font point-size="7.5">&#8220;negative: dull (negated)&#8221;</font>>, fillcolor="#fdeee6", color="#f47230"];
+  enc    [label=<DeBERTaV3<br/><font point-size="7.5">[CLS] <i>x</i><sub>i</sub> [SEP] <i>e</i><sub>i</sub> [SEP] &#8594; <i>h</i><sub>i</sub></font>>];
+  gate   [label=<Gated fusion (Eq. 9&#8211;11)<br/><font point-size="7.5"><i>z</i><sub>i</sub> = [<i>h</i><sub>i</sub> ; <i>g</i><sub>i</sub>(<i>h</i><sub>i</sub>, <i>o</i><sub>i</sub>, <i>r</i><sub>i</sub>) &#8857; <i>o</i><sub>i</sub>]</font>>];
+  soft   [label=<Softmax &#375;<sub>i</sub>>];
+  loss   [label=<Loss (Eq. 12)<br/><font point-size="7.5">CE + &#955; <i>r</i><sub>i</sub> KL(&#960;<sub>i</sub> &#8214; &#375;<sub>i</sub>)</font>>, fillcolor="#fff6e5", color="#f2a600", style="rounded,filled,dashed"];
+  r7     [label=<R7 refinement (Eq. 13)<br/><font point-size="7.5">dev-tuned, audited</font>>];
+  out    [label=<<b>Label, confidence,<br/>explanation trace</b>>, fillcolor="#dff1f9", color="#0098CD", penwidth=1.0];
+
+  train -> induce; train -> vader [style=invis];
+  induce -> eso; vader -> eso;
+  {rank=same; induce; vader;}
+  eso -> reason; x -> reason;
+  {rank=same; eso; x;}
+  reason -> feats [label=" A", fontcolor="#00795f", color="#00a383"];
+  reason -> hint  [label=" B", fontcolor="#c4501a", color="#f47230"];
+  {rank=same; feats; hint;}
+  hint -> enc [color="#f47230"]; x -> enc [style=dashed];
+  feats -> gate [color="#00a383"]; enc -> gate;
+  gate -> soft;
+  soft -> loss [style=dashed]; feats -> loss [style=dashed, color="#00a383"];
+  {rank=same; soft; loss;}
+  soft -> r7; r7 -> out; {rank=same; r7; out;}
+}

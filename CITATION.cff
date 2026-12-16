@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, ontology or data, please cite the article below."
+title: "ESO: leakage-free ontology grounding of DeBERTaV3 for sentiment classification (code and data)"
+authors:
+  - family-names: Bui
+    given-names: Chi-Thanh
+    affiliation: "Nha Trang University, Vietnam"
+  - family-names: Pham
+    given-names: Thi-Thu-Thuy
+    affiliation: "Nha Trang University, Vietnam"
+  - family-names: Thai
+    given-names: Minh-Tuan
+    affiliation: "Can Tho University, Vietnam"
+  - family-names: Nguyen
+    given-names: Huu-Hoa
+    affiliation: "Can Tho University, Vietnam"
+preferred-citation:
+  type: article
+  title: "Leakage-Free Ontology Grounding of DeBERTaV3 for Calibrated and Explainable Sentiment Classification"
+  authors:
+    - family-names: Bui
+      given-names: Chi-Thanh
+    - family-names: Pham
+      given-names: Thi-Thu-Thuy
+    - family-names: Thai
+      given-names: Minh-Tuan
+    - family-names: Nguyen
+      given-names: Huu-Hoa
+  journal: "International Journal of Interactive Multimedia and Artificial Intelligence"
+  notes: "Submitted"

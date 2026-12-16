@@ -1,0 +1,5 @@
+baseline -> baseline_rule: mean dF1=-0.02 pts (sd 0.04), wins 0/5, t-test p=0.3739 | ensemble dF1=-0.06 CI95=[-0.13,-0.00] McNemar b=13 c=5 p=0.0963 (Holm 0.2888)
+baseline -> raw_gate_cons: mean dF1=+0.04 pts (sd 0.90), wins 4/5, t-test p=0.9183 | ensemble dF1=+0.34 CI95=[-0.11,+0.79] McNemar b=386 c=443 p=0.0517 (Holm 0.2586)
+baseline -> raw_gate_cons_hint: mean dF1=-0.09 pts (sd 0.44), wins 2/5, t-test p=0.6848 | ensemble dF1=+0.15 CI95=[-0.38,+0.68] McNemar b=524 c=565 p=0.2254 (Holm 0.4509)
+baseline -> raw_gate_cons_hint_rule: mean dF1=-0.09 pts (sd 0.44), wins 2/5, t-test p=0.6848 | ensemble dF1=+0.15 CI95=[-0.38,+0.68] McNemar b=524 c=565 p=0.2254 (Holm 0.4509)
+baseline -> raw_gate_cons_rule: mean dF1=+0.04 pts (sd 0.90), wins 4/5, t-test p=0.9183 | ensemble dF1=+0.34 CI95=[-0.11,+0.79] McNemar b=386 c=443 p=0.0517 (Holm 0.2586)

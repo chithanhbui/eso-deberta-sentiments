@@ -1,0 +1,1 @@
+baseline_hint -> baseline_hint: mean dF1=-0.67 pts (sd 0.67), wins 1/5, t-test p=0.0886 | ensemble dF1=-0.92 CI95=[-2.07,+0.23] McNemar b=18 c=10 p=0.1849 (Holm 0.1849)

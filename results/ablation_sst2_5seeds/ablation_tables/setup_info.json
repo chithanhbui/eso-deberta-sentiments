@@ -1,0 +1,49 @@
+{
+ "code_version": "v3.2 — giống hệt mã đã chạy Version 4 (ijimai-v3)",
+ "sst2_dir": "/kaggle/input/datasets/phmththuthy/eso-ijimai-v3/eso-ijimai/data/sst2",
+ "sst2_train_sha256_16": "a3de14f30a2ea6b0",
+ "model": "/kaggle/working/eso_data/models/deberta-v3-base",
+ "vader": "/kaggle/working/external/vader_lexicon.txt",
+ "reference": {
+  "sst2": "/kaggle/input/datasets/phmththuthy/results-v4/results/sst2",
+  "sst2_nocrossfit": "/kaggle/input/datasets/phmththuthy/results-v4/results/sst2_nocrossfit",
+  "sst2_novader": "/kaggle/input/datasets/phmththuthy/results-v4/results/sst2_novader",
+  "lowres_sst2_01pct": "/kaggle/input/datasets/phmththuthy/results-v4/results/lowres_sst2_01pct"
+ },
+ "repro": {
+  "minutes": 2.6,
+  "data_ok": true,
+  "n_train": 606,
+  "n_lexicon": 7584,
+  "coverage": {
+   "train": [
+    0.7607260726072608,
+    0.7408539056777954
+   ],
+   "dev": [
+    0.740460282108389,
+    0.741064190864563
+   ],
+   "test": [
+    0.9185779816513762,
+    0.740058422088623
+   ]
+  },
+  "f1_now": 0.908208593865134,
+  "f1_v4": 0.908208593865134,
+  "f1_diff_pts": 0.0
+ },
+ "seeds": [
+  100,
+  2025
+ ],
+ "ablations": [
+  "nocrossfit",
+  "novader",
+  "gate",
+  "concat",
+  "evidence"
+ ],
+ "precision": "fp16",
+ "minutes_total": 147.2
+}

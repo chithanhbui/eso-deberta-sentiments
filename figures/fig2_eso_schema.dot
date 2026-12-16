@@ -1,0 +1,39 @@
+digraph G {
+  graph [rankdir=TB, fontname="Inter", nodesep=0.12, ranksep=0.22, pad=0.03, splines=spline];
+  node  [shape=plain, fontname="Inter", fontsize=9.5];
+  edge  [color="#5a6b75", arrowsize=0.5, penwidth=0.8, fontname="Inter", fontsize=8, fontcolor="#1f5f7a"];
+  ex [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="1" color="#b0b0b0" bgcolor="#ffffff" style="dashed">
+     <tr><td align="left"><font point-size="8"><b>eso:lex_sst2_not_bad</b></font></td></tr>
+     <tr><td align="left"><font point-size="8">a LexicalisedNegation</font></td></tr>
+     <tr><td align="left"><font point-size="8">&#8220;not bad&#8221; &#183; hasPolarity Positive</font></td></tr>
+     <tr><td align="left"><font point-size="8">confidence 0.750 &#183; frequency 7</font></td></tr></table>>];
+  lex [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3" color="#0098CD" bgcolor="#dff1f9" style="rounded">
+     <tr><td><b>LexiconEntry</b></td></tr>
+     <tr><td><font point-size="8">&#8849; ontolex:LexicalEntry</font></td></tr>
+     <tr><td><font point-size="8">&#8835; MultiWordExpression<br/>&#8835; LexicalisedNegation</font></td></tr></table>>];
+  pol [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3" color="#00b894" bgcolor="#e8f7f2" style="rounded">
+     <tr><td><b>SentimentCategory</b></td></tr><tr><td><font point-size="8">&#8801; marl:Polarity</font></td></tr>
+     <tr><td><font point-size="8">Positive | Neutral |<br/>Negative</font></td></tr></table>>];
+  inten [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3" color="#00b894" bgcolor="#e8f7f2" style="rounded">
+     <tr><td><b>IntensityLevel</b></td></tr><tr><td><font point-size="8">High | Medium |<br/>Low</font></td></tr></table>>];
+  vs [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3" color="#f47230" bgcolor="#fdeee6" style="rounded">
+     <tr><td><b>ValenceShifter</b></td></tr>
+     <tr><td><font point-size="8">NegationCue (19)<br/>IntensifierCue (29)<br/>DowntonerCue (15)<br/>ContrastCue (12)</font></td></tr></table>>];
+  dom [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3" color="#8fbfd6" bgcolor="#f2f9fc" style="rounded"><tr><td><b>DomainTag</b></td></tr></table>>];
+  rule [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3" color="#8fbfd6" bgcolor="#f2f9fc" style="rounded">
+     <tr><td><b>InferenceRule</b></td></tr><tr><td><font point-size="8">R1&#8211;R7</font></td></tr></table>>];
+  trace [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3" color="#8fbfd6" bgcolor="#f2f9fc" style="rounded">
+     <tr><td><b>ExplanationTrace</b></td></tr></table>>];
+  ex -> lex [style=dotted, arrowhead=empty, label=" rdf:type"];
+  lex -> pol   [label="hasPolarity"];
+  lex -> inten [label="hasIntensity"];
+  lex -> dom   [label="belongsToDomain"];
+  lex -> vs    [label="modifiedBy"];
+  rule -> trace [label=" generates"];
+  trace -> vs  [label=" hasCue"];
+  {rank=same; pol; inten;}
+  {rank=same; dom; vs;}
+  pol -> dom [style=invis]; inten -> vs [style=invis];
+  dom -> rule [style=invis];
+  {rank=same; rule; trace;}
+}

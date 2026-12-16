@@ -1,0 +1,16 @@
+{
+  "precision": "fp16",
+  "resume_ok": true,
+  "fp16_ok": true,
+  "smoke_version": 4,
+  "decided": "2026-12-05 03:49",
+  "smoke_fp16_acc": {
+    "raw_gate+cons+hint+rule": 0.8349,
+    "raw_gate+cons+rule": 0.867,
+    "baseline": 0.8888
+  },
+  "smoke_hint_reliance": {
+    "acc_drop": -0.04931192660550454,
+    "pred_change_rate": 0.13876146788990826
+  }
+}

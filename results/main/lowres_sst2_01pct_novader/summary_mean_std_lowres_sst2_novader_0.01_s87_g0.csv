@@ -1,0 +1,6 @@
+,Accuracy,Accuracy,F1_Macro,F1_Macro,AUC,AUC,ECE,ECE,Recall_Macro,Recall_Macro,best_dev_f1,best_dev_f1,n_added_params,n_added_params,train_time_s,train_time_s,imdb_Accuracy,imdb_Accuracy,imdb_F1_Macro,imdb_F1_Macro
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+variant,,,,,,,,,,,,,,,,,,,,
+baseline+hint,0.8968,,0.8966,,0.9589,,0.0787,,,,0.9093,,1538.0,,116.8304,,0.837,,0.8352,
+raw_gate+cons+hint,0.9278,,0.9277,,0.9607,,0.0067,,,,0.9154,,14146.0,,132.3167,,0.758,,0.7452,
+raw_gate+cons+hint+rule,0.93,,0.93,,0.9607,,0.0067,,,,0.9154,,14146.0,,132.3167,,0.775,,0.7645,

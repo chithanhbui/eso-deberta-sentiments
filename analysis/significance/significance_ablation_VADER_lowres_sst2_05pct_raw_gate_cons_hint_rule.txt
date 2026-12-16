@@ -1,0 +1,1 @@
+raw_gate_cons_hint_rule -> raw_gate_cons_hint_rule: mean dF1=+0.18 pts (sd 0.45), wins 3/5, t-test p=0.4122 | ensemble dF1=+0.80 CI95=[-0.00,+1.72] McNemar b=4 c=11 p=0.1185 (Holm 0.1185)

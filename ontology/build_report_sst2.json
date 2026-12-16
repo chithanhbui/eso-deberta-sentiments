@@ -1,0 +1,30 @@
+{
+  "candidates": 63758,
+  "freq_ok": 31890,
+  "mwe_compositional_dropped": 12102,
+  "mwe_weak_dropped": 5,
+  "kept": 13713,
+  "kept_mwe": 6788,
+  "kept_lexicalised_negation": 483,
+  "kept_Negative": 6831,
+  "kept_Positive": 6882,
+  "kept_HighIntensity": 508,
+  "kept_MediumIntensity": 5434,
+  "kept_LowIntensity": 7771,
+  "min_df": 5,
+  "q_min": 0.7,
+  "mwe_gain": 0.08,
+  "alpha": 1.0,
+  "max_n": 3,
+  "intensity_thresholds": {
+    "high": 0.95,
+    "medium": 0.88
+  },
+  "train_texts": 60614,
+  "train_class_counts": {
+    "Negative": 26802,
+    "Positive": 33812
+  },
+  "source_file": "train.csv",
+  "kept_total_after_merge": 13713
+}

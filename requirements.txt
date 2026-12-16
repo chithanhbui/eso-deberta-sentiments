@@ -1,0 +1,12 @@
+# Experiments ran on Kaggle's default Python GPU image (December 2026); versions were not pinned.
+torch
+transformers
+sentencepiece
+protobuf
+datasets
+scikit-learn
+scipy
+numpy
+pandas
+matplotlib
+openpyxl

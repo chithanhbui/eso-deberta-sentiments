@@ -1,0 +1,54 @@
+{
+ "code_version": "v3.2 — giống hệt mã đã chạy Version 4 (ijimai-v3)",
+ "data_source": "input: /kaggle/input/notebooks/phmththuthy/ijimai-v3/eso_data",
+ "train_csv_sha256_16": "7454296ff029e813",
+ "model": "/kaggle/working/eso_data/models/deberta-v3-base",
+ "reference": {
+  "0.01": "/kaggle/working/reference/lowres_tweeteval_01pct",
+  "0.05": "/kaggle/working/reference/lowres_tweeteval_05pct"
+ },
+ "vader_for_repro": "/kaggle/working/external/vader_lexicon.txt",
+ "repro": {
+  "minutes": 2.1,
+  "data_ok": true,
+  "n_train": 456,
+  "n_lexicon": 7620,
+  "coverage": {
+   "train": [
+    0.8859649122807017,
+    0.7362176775932312
+   ],
+   "dev": [
+    0.91,
+    0.7392465472221375
+   ],
+   "test": [
+    0.8025887333116248,
+    0.734791100025177
+   ]
+  },
+  "f1_now": 0.6580858387542329,
+  "f1_v4": 0.6580858387542329,
+  "f1_diff_pts": 0.0
+ },
+ "fractions": [
+  0.01,
+  0.05
+ ],
+ "seeds": [
+  13,
+  42,
+  87,
+  100,
+  2025
+ ],
+ "variants": [
+  "baseline+hint",
+  "raw_gate+cons",
+  "raw_gate+cons+rule",
+  "raw_gate+cons+hint",
+  "raw_gate+cons+hint+rule"
+ ],
+ "precision": "fp16",
+ "minutes_total": 51.9
+}

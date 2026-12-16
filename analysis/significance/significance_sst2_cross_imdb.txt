@@ -1,0 +1,8 @@
+[skip] no common seeds for baseline_hint
+[skip] no common seeds for raw_concat
+[skip] no common seeds for raw_gate
+baseline -> baseline_rule: mean dF1=+0.02 pts (sd 0.06), wins 2/5, t-test p=0.4769 | ensemble dF1=+0.00 CI95=[+0.00,+0.00] McNemar b=0 c=0 p=1.0000 (Holm 1.0000)
+baseline -> raw_gate_cons: mean dF1=-0.21 pts (sd 0.33), wins 1/5, t-test p=0.2305 | ensemble dF1=-0.65 CI95=[-1.35,+0.04] McNemar b=31 c=18 p=0.0854 (Holm 0.3648)
+baseline -> raw_gate_cons_hint: mean dF1=-0.49 pts (sd 0.71), wins 2/5, t-test p=0.1973 | ensemble dF1=-0.60 CI95=[-1.20,+0.00] McNemar b=25 c=13 p=0.0730 (Holm 0.3648)
+baseline -> raw_gate_cons_hint_rule: mean dF1=-0.52 pts (sd 0.73), wins 2/5, t-test p=0.1840 | ensemble dF1=-0.50 CI95=[-1.15,+0.11] McNemar b=26 c=16 p=0.1641 (Holm 0.3648)
+baseline -> raw_gate_cons_rule: mean dF1=-0.20 pts (sd 0.34), wins 2/5, t-test p=0.2613 | ensemble dF1=-0.65 CI95=[-1.35,+0.05] McNemar b=32 c=19 p=0.0919 (Holm 0.3648)

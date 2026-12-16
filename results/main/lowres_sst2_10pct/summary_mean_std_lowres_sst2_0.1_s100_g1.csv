@@ -1,0 +1,10 @@
+,Accuracy,Accuracy,F1_Macro,F1_Macro,AUC,AUC,ECE,ECE,Recall_Macro,Recall_Macro,best_dev_f1,best_dev_f1,n_added_params,n_added_params,train_time_s,train_time_s,imdb_Accuracy,imdb_Accuracy,imdb_F1_Macro,imdb_F1_Macro
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+variant,,,,,,,,,,,,,,,,,,,,
+baseline,0.9461,,0.9461,,0.9834,,0.0489,,,,0.9373,,1538.0,,339.8239,,0.93,,0.9299,
+baseline+hint,0.9392,,0.9392,,0.9847,,0.0336,,,,0.9388,,1538.0,,267.3198,,0.93,,0.93,
+baseline+rule,0.945,,0.9449,,0.9834,,0.0489,,,,0.9373,,1538.0,,339.8239,,0.927,,0.9269,
+raw_gate+cons,0.9484,,0.9484,,0.9843,,0.0169,,,,0.939,,14146.0,,300.643,,0.901,,0.9007,
+raw_gate+cons+hint,0.9461,,0.9461,,0.9704,,0.0162,,,,0.9407,,14146.0,,481.9716,,0.916,,0.916,
+raw_gate+cons+hint+rule,0.9461,,0.9461,,0.9704,,0.0162,,,,0.9407,,14146.0,,481.9716,,0.916,,0.916,
+raw_gate+cons+rule,0.9461,,0.9461,,0.9843,,0.0169,,,,0.939,,14146.0,,300.643,,0.898,,0.8977,

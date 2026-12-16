@@ -1,0 +1,6 @@
+comparison,seeds,dF1,F1_pos_seeds,F1_p,dECE,ECE_pos_seeds,ECE_p,ddisagree_acc,disagree_acc_pos_seeds,disagree_acc_p,dhint_acc_drop,hint_acc_drop_pos_seeds,hint_acc_drop_p
+Bỏ cross-fitting,5,-0.99,0,0.0805,-0.17,2,0.4556,-7.44,0,0.0063,-0.69,1.0,0.1583
+Bỏ VADER,5,-0.0,2,0.9967,-0.73,0,0.0179,-1.51,1,0.0385,0.11,2.0,0.7751
+Bỏ ràng buộc nhất quán,5,-0.23,2,0.4021,1.5,5,0.0097,-0.23,1,0.7396,,,
+Ghép nối thay cổng,5,0.14,3,0.5934,-0.25,1,0.2875,0.23,1,0.8276,,,
+Evidence only so với Baseline,5,-0.69,1,0.0519,0.02,2,0.9579,-5.58,0,0.019,,,
